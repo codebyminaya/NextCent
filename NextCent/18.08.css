@@ -14,14 +14,13 @@ body {
 header {
     width: 100%;
     height: 80px;
-    
     display: flex;
     justify-content: space-around;
     align-items: center;
 }
 
 .logo img {
-    width: 120px;
+    width: 121px;
 }
 
 .navigation {
@@ -33,7 +32,7 @@ header {
 nav ul {
     display: flex;
     list-style: none;
-    gap: 30px;
+    gap: 31px;
 }
 
 li a {
