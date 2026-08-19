@@ -14,9 +14,9 @@ body {
 header {
     width: 100%;
     height: 80px;
-    padding: 0 8%;
+    
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
     align-items: center;
 }
 
@@ -42,16 +42,23 @@ li a {
 }
 
 button {
+    width: 102px;
+    height: 40px;
     border: none;
     background-color: #4caf63;
     color: white;
-    padding: 12px 25px;
+    text-align: center;
+    padding: 3px;
+    border-radius: 5px;
 
 }
 
 .hero {
     background-color: #f5f7fa;
-    padding: 60px 8%;
+    padding: 60px ;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
 }
 
 .hero-parent {
@@ -83,7 +90,8 @@ button {
 }
 
 .clients {
-    padding: 50px 8%;
+    padding: 50px ;
+    margin-bottom: 30px;
     text-align: center;
 }
 
@@ -99,7 +107,7 @@ button {
 
 .icon {
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
     margin-top: 35px;
     font-size: 28px;
 }
@@ -150,7 +158,7 @@ button {
 }
 
 .pixelgrade {
-    padding: 60px 8%;
+    padding: 60px ;
 }
 
 .parent3 {
